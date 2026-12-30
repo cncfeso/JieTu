@@ -1,0 +1,4 @@
+# Keep embedded XAML and text resources byte-identical on every checkout.
+* -text
+*.png binary
+*.ico binary

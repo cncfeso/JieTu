@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+.vscode/
+QA/
+volume/
+*.exe
+*.pdb
+*.part
+*.log
+*.user
+*.suo
+*.tsv
+Thumbs.db
+Desktop.ini
+解图结果/
